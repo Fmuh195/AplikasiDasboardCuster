@@ -1,0 +1,5 @@
+config.php
+koneksi.php
+.env
+/uploads/
+*.log

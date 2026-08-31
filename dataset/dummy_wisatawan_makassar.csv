@@ -1,0 +1,649 @@
+Tahun,Bulan,Objek Wisata,Jenis Hari,Wisatawan Lokal,Wisatawan Mancanegara,Total Kunjungan
+2023,1,Akkarena,Weekday,4735,425,5160
+2023,1,Akkarena,Weekend,3245,215,3460
+2023,1,Benteng Somba Opu,Weekday,3573,218,3791
+2023,1,Benteng Somba Opu,Weekend,1528,291,1819
+2023,1,Bugis Waterpark,Weekday,5398,280,5678
+2023,1,Bugis Waterpark,Weekend,3694,327,4021
+2023,1,CPI (Center Point of Indonesia),Weekday,8814,635,9449
+2023,1,CPI (Center Point of Indonesia),Weekend,4729,267,4996
+2023,1,Fort Rotterdam,Weekday,5631,934,6565
+2023,1,Fort Rotterdam,Weekend,5321,846,6167
+2023,1,Masjid 99 Kubah,Weekday,4758,423,5181
+2023,1,Masjid 99 Kubah,Weekend,3803,269,4072
+2023,1,Pantai Losari,Weekday,8992,1019,10011
+2023,1,Pantai Losari,Weekend,6324,1060,7384
+2023,1,Paotere,Weekday,1993,301,2294
+2023,1,Paotere,Weekend,1400,108,1508
+2023,1,Pulau Samalona,Weekday,3847,714,4561
+2023,1,Pulau Samalona,Weekend,2275,526,2801
+2023,2,Akkarena,Weekday,2454,191,2645
+2023,2,Akkarena,Weekend,2165,220,2385
+2023,2,Benteng Somba Opu,Weekday,2428,161,2589
+2023,2,Benteng Somba Opu,Weekend,1656,206,1862
+2023,2,Bugis Waterpark,Weekday,4754,288,5042
+2023,2,Bugis Waterpark,Weekend,2759,182,2941
+2023,2,CPI (Center Point of Indonesia),Weekday,3781,412,4193
+2023,2,CPI (Center Point of Indonesia),Weekend,3316,402,3718
+2023,2,Fort Rotterdam,Weekday,4520,704,5224
+2023,2,Fort Rotterdam,Weekend,2633,417,3050
+2023,2,Masjid 99 Kubah,Weekday,3411,333,3744
+2023,2,Masjid 99 Kubah,Weekend,2335,414,2749
+2023,2,Pantai Losari,Weekday,5681,292,5973
+2023,2,Pantai Losari,Weekend,2741,514,3255
+2023,2,Paotere,Weekday,1441,217,1658
+2023,2,Paotere,Weekend,1376,161,1537
+2023,2,Pulau Samalona,Weekday,2602,435,3037
+2023,2,Pulau Samalona,Weekend,1534,202,1736
+2023,3,Akkarena,Weekday,3331,270,3601
+2023,3,Akkarena,Weekend,3089,141,3230
+2023,3,Benteng Somba Opu,Weekday,1905,290,2195
+2023,3,Benteng Somba Opu,Weekend,1840,256,2096
+2023,3,Bugis Waterpark,Weekday,2932,179,3111
+2023,3,Bugis Waterpark,Weekend,2607,106,2713
+2023,3,CPI (Center Point of Indonesia),Weekday,3906,410,4316
+2023,3,CPI (Center Point of Indonesia),Weekend,2866,174,3040
+2023,3,Fort Rotterdam,Weekday,4007,609,4616
+2023,3,Fort Rotterdam,Weekend,2745,185,2930
+2023,3,Masjid 99 Kubah,Weekday,3078,464,3542
+2023,3,Masjid 99 Kubah,Weekend,2999,298,3297
+2023,3,Pantai Losari,Weekday,5414,1042,6456
+2023,3,Pantai Losari,Weekend,1777,605,2382
+2023,3,Paotere,Weekday,1490,211,1701
+2023,3,Paotere,Weekend,1163,162,1325
+2023,3,Pulau Samalona,Weekday,3048,497,3545
+2023,3,Pulau Samalona,Weekend,1972,293,2265
+2023,4,Akkarena,Weekday,3652,167,3819
+2023,4,Akkarena,Weekend,3092,216,3308
+2023,4,Benteng Somba Opu,Weekday,2778,262,3040
+2023,4,Benteng Somba Opu,Weekend,2102,143,2245
+2023,4,Bugis Waterpark,Weekday,3641,195,3836
+2023,4,Bugis Waterpark,Weekend,3436,93,3529
+2023,4,CPI (Center Point of Indonesia),Weekday,4892,407,5299
+2023,4,CPI (Center Point of Indonesia),Weekend,2265,335,2600
+2023,4,Fort Rotterdam,Weekday,4207,1229,5436
+2023,4,Fort Rotterdam,Weekend,2736,527,3263
+2023,4,Masjid 99 Kubah,Weekday,3510,608,4118
+2023,4,Masjid 99 Kubah,Weekend,1559,315,1874
+2023,4,Pantai Losari,Weekday,6052,732,6784
+2023,4,Pantai Losari,Weekend,2428,508,2936
+2023,4,Paotere,Weekday,1965,321,2286
+2023,4,Paotere,Weekend,965,110,1075
+2023,4,Pulau Samalona,Weekday,2392,555,2947
+2023,4,Pulau Samalona,Weekend,1697,487,2184
+2023,5,Akkarena,Weekday,3010,261,3271
+2023,5,Akkarena,Weekend,2524,131,2655
+2023,5,Benteng Somba Opu,Weekday,3120,389,3509
+2023,5,Benteng Somba Opu,Weekend,1185,279,1464
+2023,5,Bugis Waterpark,Weekday,4027,225,4252
+2023,5,Bugis Waterpark,Weekend,2954,175,3129
+2023,5,CPI (Center Point of Indonesia),Weekday,5420,511,5931
+2023,5,CPI (Center Point of Indonesia),Weekend,3622,488,4110
+2023,5,Fort Rotterdam,Weekday,4349,729,5078
+2023,5,Fort Rotterdam,Weekend,2831,506,3337
+2023,5,Masjid 99 Kubah,Weekday,3189,594,3783
+2023,5,Masjid 99 Kubah,Weekend,2062,514,2576
+2023,5,Pantai Losari,Weekday,5736,875,6611
+2023,5,Pantai Losari,Weekend,2809,293,3102
+2023,5,Paotere,Weekday,1341,227,1568
+2023,5,Paotere,Weekend,1405,95,1500
+2023,5,Pulau Samalona,Weekday,2737,356,3093
+2023,5,Pulau Samalona,Weekend,1619,238,1857
+2023,6,Akkarena,Weekday,4662,214,4876
+2023,6,Akkarena,Weekend,3499,338,3837
+2023,6,Benteng Somba Opu,Weekday,3817,344,4161
+2023,6,Benteng Somba Opu,Weekend,2592,419,3011
+2023,6,Bugis Waterpark,Weekday,7268,710,7978
+2023,6,Bugis Waterpark,Weekend,5025,302,5327
+2023,6,CPI (Center Point of Indonesia),Weekday,7845,855,8700
+2023,6,CPI (Center Point of Indonesia),Weekend,6097,660,6757
+2023,6,Fort Rotterdam,Weekday,6061,1310,7371
+2023,6,Fort Rotterdam,Weekend,4754,722,5476
+2023,6,Masjid 99 Kubah,Weekday,6103,796,6899
+2023,6,Masjid 99 Kubah,Weekend,3287,560,3847
+2023,6,Pantai Losari,Weekday,9885,848,10733
+2023,6,Pantai Losari,Weekend,4725,895,5620
+2023,6,Paotere,Weekday,2210,309,2519
+2023,6,Paotere,Weekend,1859,133,1992
+2023,6,Pulau Samalona,Weekday,3359,533,3892
+2023,6,Pulau Samalona,Weekend,3501,586,4087
+2023,7,Akkarena,Weekday,5434,557,5991
+2023,7,Akkarena,Weekend,4160,195,4355
+2023,7,Benteng Somba Opu,Weekday,3353,707,4060
+2023,7,Benteng Somba Opu,Weekend,2287,428,2715
+2023,7,Bugis Waterpark,Weekday,5353,317,5670
+2023,7,Bugis Waterpark,Weekend,4363,194,4557
+2023,7,CPI (Center Point of Indonesia),Weekday,4656,826,5482
+2023,7,CPI (Center Point of Indonesia),Weekend,4648,673,5321
+2023,7,Fort Rotterdam,Weekday,9922,507,10429
+2023,7,Fort Rotterdam,Weekend,5280,407,5687
+2023,7,Masjid 99 Kubah,Weekday,7412,799,8211
+2023,7,Masjid 99 Kubah,Weekend,2804,622,3426
+2023,7,Pantai Losari,Weekday,7940,1134,9074
+2023,7,Pantai Losari,Weekend,5804,856,6660
+2023,7,Paotere,Weekday,2896,254,3150
+2023,7,Paotere,Weekend,2806,257,3063
+2023,7,Pulau Samalona,Weekday,4171,766,4937
+2023,7,Pulau Samalona,Weekend,3735,684,4419
+2023,8,Akkarena,Weekday,3153,266,3419
+2023,8,Akkarena,Weekend,932,128,1060
+2023,8,Benteng Somba Opu,Weekday,2397,237,2634
+2023,8,Benteng Somba Opu,Weekend,2292,148,2440
+2023,8,Bugis Waterpark,Weekday,4647,272,4919
+2023,8,Bugis Waterpark,Weekend,4097,98,4195
+2023,8,CPI (Center Point of Indonesia),Weekday,6224,506,6730
+2023,8,CPI (Center Point of Indonesia),Weekend,2778,394,3172
+2023,8,Fort Rotterdam,Weekday,5485,586,6071
+2023,8,Fort Rotterdam,Weekend,3261,628,3889
+2023,8,Masjid 99 Kubah,Weekday,5042,190,5232
+2023,8,Masjid 99 Kubah,Weekend,2346,370,2716
+2023,8,Pantai Losari,Weekday,8630,1032,9662
+2023,8,Pantai Losari,Weekend,2887,461,3348
+2023,8,Paotere,Weekday,1688,212,1900
+2023,8,Paotere,Weekend,1632,79,1711
+2023,8,Pulau Samalona,Weekday,3325,420,3745
+2023,8,Pulau Samalona,Weekend,2219,310,2529
+2023,9,Akkarena,Weekday,4111,266,4377
+2023,9,Akkarena,Weekend,2772,198,2970
+2023,9,Benteng Somba Opu,Weekday,1895,284,2179
+2023,9,Benteng Somba Opu,Weekend,1788,276,2064
+2023,9,Bugis Waterpark,Weekday,4647,185,4832
+2023,9,Bugis Waterpark,Weekend,2981,135,3116
+2023,9,CPI (Center Point of Indonesia),Weekday,5041,427,5468
+2023,9,CPI (Center Point of Indonesia),Weekend,2975,414,3389
+2023,9,Fort Rotterdam,Weekday,3474,840,4314
+2023,9,Fort Rotterdam,Weekend,2888,363,3251
+2023,9,Masjid 99 Kubah,Weekday,3243,487,3730
+2023,9,Masjid 99 Kubah,Weekend,1821,461,2282
+2023,9,Pantai Losari,Weekday,5759,576,6335
+2023,9,Pantai Losari,Weekend,3577,413,3990
+2023,9,Paotere,Weekday,1659,190,1849
+2023,9,Paotere,Weekend,1432,103,1535
+2023,9,Pulau Samalona,Weekday,3353,573,3926
+2023,9,Pulau Samalona,Weekend,2484,317,2801
+2023,10,Akkarena,Weekday,3537,194,3731
+2023,10,Akkarena,Weekend,2850,160,3010
+2023,10,Benteng Somba Opu,Weekday,1897,308,2205
+2023,10,Benteng Somba Opu,Weekend,1684,194,1878
+2023,10,Bugis Waterpark,Weekday,4791,195,4986
+2023,10,Bugis Waterpark,Weekend,2789,98,2887
+2023,10,CPI (Center Point of Indonesia),Weekday,4116,486,4602
+2023,10,CPI (Center Point of Indonesia),Weekend,2210,180,2390
+2023,10,Fort Rotterdam,Weekday,4430,796,5226
+2023,10,Fort Rotterdam,Weekend,2689,335,3024
+2023,10,Masjid 99 Kubah,Weekday,3169,378,3547
+2023,10,Masjid 99 Kubah,Weekend,2318,213,2531
+2023,10,Pantai Losari,Weekday,4356,451,4807
+2023,10,Pantai Losari,Weekend,4597,600,5197
+2023,10,Paotere,Weekday,1392,197,1589
+2023,10,Paotere,Weekend,1196,106,1302
+2023,10,Pulau Samalona,Weekday,2464,431,2895
+2023,10,Pulau Samalona,Weekend,2092,455,2547
+2023,11,Akkarena,Weekday,3552,187,3739
+2023,11,Akkarena,Weekend,2396,192,2588
+2023,11,Benteng Somba Opu,Weekday,2931,439,3370
+2023,11,Benteng Somba Opu,Weekend,2225,180,2405
+2023,11,Bugis Waterpark,Weekday,4867,169,5036
+2023,11,Bugis Waterpark,Weekend,2296,161,2457
+2023,11,CPI (Center Point of Indonesia),Weekday,3781,373,4154
+2023,11,CPI (Center Point of Indonesia),Weekend,1789,262,2051
+2023,11,Fort Rotterdam,Weekday,4482,589,5071
+2023,11,Fort Rotterdam,Weekend,2816,460,3276
+2023,11,Masjid 99 Kubah,Weekday,2341,641,2982
+2023,11,Masjid 99 Kubah,Weekend,2691,243,2934
+2023,11,Pantai Losari,Weekday,6019,1035,7054
+2023,11,Pantai Losari,Weekend,3651,544,4195
+2023,11,Paotere,Weekday,1957,193,2150
+2023,11,Paotere,Weekend,1640,95,1735
+2023,11,Pulau Samalona,Weekday,2441,481,2922
+2023,11,Pulau Samalona,Weekend,2105,493,2598
+2023,12,Akkarena,Weekday,5812,531,6343
+2023,12,Akkarena,Weekend,3438,293,3731
+2023,12,Benteng Somba Opu,Weekday,4266,721,4987
+2023,12,Benteng Somba Opu,Weekend,3257,283,3540
+2023,12,Bugis Waterpark,Weekday,8466,529,8995
+2023,12,Bugis Waterpark,Weekend,4142,309,4451
+2023,12,CPI (Center Point of Indonesia),Weekday,10915,862,11777
+2023,12,CPI (Center Point of Indonesia),Weekend,7047,582,7629
+2023,12,Fort Rotterdam,Weekday,4918,1007,5925
+2023,12,Fort Rotterdam,Weekend,4947,852,5799
+2023,12,Masjid 99 Kubah,Weekday,7066,358,7424
+2023,12,Masjid 99 Kubah,Weekend,3047,201,3248
+2023,12,Pantai Losari,Weekday,6572,1827,8399
+2023,12,Pantai Losari,Weekend,6686,1220,7906
+2023,12,Paotere,Weekday,2117,465,2582
+2023,12,Paotere,Weekend,2230,178,2408
+2023,12,Pulau Samalona,Weekday,7451,1289,8740
+2023,12,Pulau Samalona,Weekend,3432,746,4178
+2024,1,Akkarena,Weekday,6753,435,7188
+2024,1,Akkarena,Weekend,2518,292,2810
+2024,1,Benteng Somba Opu,Weekday,3023,737,3760
+2024,1,Benteng Somba Opu,Weekend,3005,302,3307
+2024,1,Bugis Waterpark,Weekday,10254,372,10626
+2024,1,Bugis Waterpark,Weekend,4334,268,4602
+2024,1,CPI (Center Point of Indonesia),Weekday,6567,942,7509
+2024,1,CPI (Center Point of Indonesia),Weekend,5005,427,5432
+2024,1,Fort Rotterdam,Weekday,9398,706,10104
+2024,1,Fort Rotterdam,Weekend,3199,811,4010
+2024,1,Masjid 99 Kubah,Weekday,5597,695,6292
+2024,1,Masjid 99 Kubah,Weekend,4401,625,5026
+2024,1,Pantai Losari,Weekday,9286,1551,10837
+2024,1,Pantai Losari,Weekend,8737,893,9630
+2024,1,Paotere,Weekday,2691,225,2916
+2024,1,Paotere,Weekend,2027,291,2318
+2024,1,Pulau Samalona,Weekday,5069,571,5640
+2024,1,Pulau Samalona,Weekend,3153,363,3516
+2024,2,Akkarena,Weekday,4663,320,4983
+2024,2,Akkarena,Weekend,4624,268,4892
+2024,2,Benteng Somba Opu,Weekday,2657,292,2949
+2024,2,Benteng Somba Opu,Weekend,1267,297,1564
+2024,2,Bugis Waterpark,Weekday,3890,231,4121
+2024,2,Bugis Waterpark,Weekend,2771,98,2869
+2024,2,CPI (Center Point of Indonesia),Weekday,7293,690,7983
+2024,2,CPI (Center Point of Indonesia),Weekend,3727,539,4266
+2024,2,Fort Rotterdam,Weekday,3294,1133,4427
+2024,2,Fort Rotterdam,Weekend,4299,509,4808
+2024,2,Masjid 99 Kubah,Weekday,4524,780,5304
+2024,2,Masjid 99 Kubah,Weekend,1882,397,2279
+2024,2,Pantai Losari,Weekday,5849,704,6553
+2024,2,Pantai Losari,Weekend,4233,180,4413
+2024,2,Paotere,Weekday,1697,126,1823
+2024,2,Paotere,Weekend,1192,102,1294
+2024,2,Pulau Samalona,Weekday,3507,410,3917
+2024,2,Pulau Samalona,Weekend,3084,439,3523
+2024,3,Akkarena,Weekday,3981,213,4194
+2024,3,Akkarena,Weekend,2531,246,2777
+2024,3,Benteng Somba Opu,Weekday,3000,289,3289
+2024,3,Benteng Somba Opu,Weekend,1903,343,2246
+2024,3,Bugis Waterpark,Weekday,4843,156,4999
+2024,3,Bugis Waterpark,Weekend,2921,170,3091
+2024,3,CPI (Center Point of Indonesia),Weekday,4621,250,4871
+2024,3,CPI (Center Point of Indonesia),Weekend,2518,379,2897
+2024,3,Fort Rotterdam,Weekday,4772,603,5375
+2024,3,Fort Rotterdam,Weekend,3410,542,3952
+2024,3,Masjid 99 Kubah,Weekday,3160,439,3599
+2024,3,Masjid 99 Kubah,Weekend,3139,281,3420
+2024,3,Pantai Losari,Weekday,5692,726,6418
+2024,3,Pantai Losari,Weekend,3948,431,4379
+2024,3,Paotere,Weekday,1332,256,1588
+2024,3,Paotere,Weekend,1187,176,1363
+2024,3,Pulau Samalona,Weekday,3633,403,4036
+2024,3,Pulau Samalona,Weekend,2666,190,2856
+2024,4,Akkarena,Weekday,4740,253,4993
+2024,4,Akkarena,Weekend,3073,202,3275
+2024,4,Benteng Somba Opu,Weekday,3550,465,4015
+2024,4,Benteng Somba Opu,Weekend,2103,259,2362
+2024,4,Bugis Waterpark,Weekday,3242,232,3474
+2024,4,Bugis Waterpark,Weekend,3559,266,3825
+2024,4,CPI (Center Point of Indonesia),Weekday,6089,934,7023
+2024,4,CPI (Center Point of Indonesia),Weekend,4626,355,4981
+2024,4,Fort Rotterdam,Weekday,2522,645,3167
+2024,4,Fort Rotterdam,Weekend,3809,545,4354
+2024,4,Masjid 99 Kubah,Weekday,4293,489,4782
+2024,4,Masjid 99 Kubah,Weekend,3215,121,3336
+2024,4,Pantai Losari,Weekday,8061,594,8655
+2024,4,Pantai Losari,Weekend,5229,880,6109
+2024,4,Paotere,Weekday,1905,202,2107
+2024,4,Paotere,Weekend,1559,139,1698
+2024,4,Pulau Samalona,Weekday,4521,512,5033
+2024,4,Pulau Samalona,Weekend,1478,278,1756
+2024,5,Akkarena,Weekday,4333,314,4647
+2024,5,Akkarena,Weekend,2599,149,2748
+2024,5,Benteng Somba Opu,Weekday,3179,304,3483
+2024,5,Benteng Somba Opu,Weekend,1893,240,2133
+2024,5,Bugis Waterpark,Weekday,5313,384,5697
+2024,5,Bugis Waterpark,Weekend,2839,105,2944
+2024,5,CPI (Center Point of Indonesia),Weekday,5159,385,5544
+2024,5,CPI (Center Point of Indonesia),Weekend,3401,415,3816
+2024,5,Fort Rotterdam,Weekday,5046,703,5749
+2024,5,Fort Rotterdam,Weekend,3644,925,4569
+2024,5,Masjid 99 Kubah,Weekday,2459,719,3178
+2024,5,Masjid 99 Kubah,Weekend,2955,334,3289
+2024,5,Pantai Losari,Weekday,6852,1047,7899
+2024,5,Pantai Losari,Weekend,3154,782,3936
+2024,5,Paotere,Weekday,2191,242,2433
+2024,5,Paotere,Weekend,1653,128,1781
+2024,5,Pulau Samalona,Weekday,3976,400,4376
+2024,5,Pulau Samalona,Weekend,2775,532,3307
+2024,6,Akkarena,Weekday,5671,538,6209
+2024,6,Akkarena,Weekend,6346,453,6799
+2024,6,Benteng Somba Opu,Weekday,5792,558,6350
+2024,6,Benteng Somba Opu,Weekend,2412,434,2846
+2024,6,Bugis Waterpark,Weekday,7376,593,7969
+2024,6,Bugis Waterpark,Weekend,5131,149,5280
+2024,6,CPI (Center Point of Indonesia),Weekday,8508,766,9274
+2024,6,CPI (Center Point of Indonesia),Weekend,4796,303,5099
+2024,6,Fort Rotterdam,Weekday,7780,1576,9356
+2024,6,Fort Rotterdam,Weekend,5713,945,6658
+2024,6,Masjid 99 Kubah,Weekday,5847,734,6581
+2024,6,Masjid 99 Kubah,Weekend,1939,538,2477
+2024,6,Pantai Losari,Weekday,11133,908,12041
+2024,6,Pantai Losari,Weekend,10746,974,11720
+2024,6,Paotere,Weekday,3257,471,3728
+2024,6,Paotere,Weekend,1459,354,1813
+2024,6,Pulau Samalona,Weekday,6480,910,7390
+2024,6,Pulau Samalona,Weekend,2826,373,3199
+2024,7,Akkarena,Weekday,7220,500,7720
+2024,7,Akkarena,Weekend,5123,330,5453
+2024,7,Benteng Somba Opu,Weekday,4157,589,4746
+2024,7,Benteng Somba Opu,Weekend,3193,404,3597
+2024,7,Bugis Waterpark,Weekday,6575,645,7220
+2024,7,Bugis Waterpark,Weekend,6868,400,7268
+2024,7,CPI (Center Point of Indonesia),Weekday,4412,1247,5659
+2024,7,CPI (Center Point of Indonesia),Weekend,8030,243,8273
+2024,7,Fort Rotterdam,Weekday,7701,924,8625
+2024,7,Fort Rotterdam,Weekend,8438,964,9402
+2024,7,Masjid 99 Kubah,Weekday,7523,565,8088
+2024,7,Masjid 99 Kubah,Weekend,4028,671,4699
+2024,7,Pantai Losari,Weekday,10749,1771,12520
+2024,7,Pantai Losari,Weekend,10566,1342,11908
+2024,7,Paotere,Weekday,2952,391,3343
+2024,7,Paotere,Weekend,2237,376,2613
+2024,7,Pulau Samalona,Weekday,5540,846,6386
+2024,7,Pulau Samalona,Weekend,2925,499,3424
+2024,8,Akkarena,Weekday,3641,385,4026
+2024,8,Akkarena,Weekend,3557,202,3759
+2024,8,Benteng Somba Opu,Weekday,3227,284,3511
+2024,8,Benteng Somba Opu,Weekend,2457,294,2751
+2024,8,Bugis Waterpark,Weekday,4859,305,5164
+2024,8,Bugis Waterpark,Weekend,3704,248,3952
+2024,8,CPI (Center Point of Indonesia),Weekday,4173,716,4889
+2024,8,CPI (Center Point of Indonesia),Weekend,3085,633,3718
+2024,8,Fort Rotterdam,Weekday,5998,1012,7010
+2024,8,Fort Rotterdam,Weekend,3335,824,4159
+2024,8,Masjid 99 Kubah,Weekday,4338,576,4914
+2024,8,Masjid 99 Kubah,Weekend,2692,371,3063
+2024,8,Pantai Losari,Weekday,5493,1147,6640
+2024,8,Pantai Losari,Weekend,4737,574,5311
+2024,8,Paotere,Weekday,1989,321,2310
+2024,8,Paotere,Weekend,1306,97,1403
+2024,8,Pulau Samalona,Weekday,2239,926,3165
+2024,8,Pulau Samalona,Weekend,2737,408,3145
+2024,9,Akkarena,Weekday,3729,224,3953
+2024,9,Akkarena,Weekend,2974,142,3116
+2024,9,Benteng Somba Opu,Weekday,2949,200,3149
+2024,9,Benteng Somba Opu,Weekend,2250,320,2570
+2024,9,Bugis Waterpark,Weekday,4307,142,4449
+2024,9,Bugis Waterpark,Weekend,2739,100,2839
+2024,9,CPI (Center Point of Indonesia),Weekday,3445,336,3781
+2024,9,CPI (Center Point of Indonesia),Weekend,3266,376,3642
+2024,9,Fort Rotterdam,Weekday,4887,759,5646
+2024,9,Fort Rotterdam,Weekend,3247,607,3854
+2024,9,Masjid 99 Kubah,Weekday,3072,653,3725
+2024,9,Masjid 99 Kubah,Weekend,2117,608,2725
+2024,9,Pantai Losari,Weekday,6946,414,7360
+2024,9,Pantai Losari,Weekend,3271,712,3983
+2024,9,Paotere,Weekday,2102,285,2387
+2024,9,Paotere,Weekend,1824,196,2020
+2024,9,Pulau Samalona,Weekday,3811,432,4243
+2024,9,Pulau Samalona,Weekend,2452,293,2745
+2024,10,Akkarena,Weekday,5141,231,5372
+2024,10,Akkarena,Weekend,2842,307,3149
+2024,10,Benteng Somba Opu,Weekday,2385,631,3016
+2024,10,Benteng Somba Opu,Weekend,2130,233,2363
+2024,10,Bugis Waterpark,Weekday,5457,325,5782
+2024,10,Bugis Waterpark,Weekend,3919,191,4110
+2024,10,CPI (Center Point of Indonesia),Weekday,4660,505,5165
+2024,10,CPI (Center Point of Indonesia),Weekend,3677,443,4120
+2024,10,Fort Rotterdam,Weekday,4182,833,5015
+2024,10,Fort Rotterdam,Weekend,4891,534,5425
+2024,10,Masjid 99 Kubah,Weekday,3763,249,4012
+2024,10,Masjid 99 Kubah,Weekend,2837,361,3198
+2024,10,Pantai Losari,Weekday,7189,898,8087
+2024,10,Pantai Losari,Weekend,3710,705,4415
+2024,10,Paotere,Weekday,2252,284,2536
+2024,10,Paotere,Weekend,1539,80,1619
+2024,10,Pulau Samalona,Weekday,3576,331,3907
+2024,10,Pulau Samalona,Weekend,2544,448,2992
+2024,11,Akkarena,Weekday,4965,247,5212
+2024,11,Akkarena,Weekend,2917,173,3090
+2024,11,Benteng Somba Opu,Weekday,2490,371,2861
+2024,11,Benteng Somba Opu,Weekend,1949,240,2189
+2024,11,Bugis Waterpark,Weekday,4400,349,4749
+2024,11,Bugis Waterpark,Weekend,4904,150,5054
+2024,11,CPI (Center Point of Indonesia),Weekday,7031,577,7608
+2024,11,CPI (Center Point of Indonesia),Weekend,4503,207,4710
+2024,11,Fort Rotterdam,Weekday,4688,968,5656
+2024,11,Fort Rotterdam,Weekend,3253,555,3808
+2024,11,Masjid 99 Kubah,Weekday,3477,713,4190
+2024,11,Masjid 99 Kubah,Weekend,3438,286,3724
+2024,11,Pantai Losari,Weekday,6899,525,7424
+2024,11,Pantai Losari,Weekend,3511,766,4277
+2024,11,Paotere,Weekday,2502,161,2663
+2024,11,Paotere,Weekend,1317,131,1448
+2024,11,Pulau Samalona,Weekday,3638,700,4338
+2024,11,Pulau Samalona,Weekend,2403,499,2902
+2024,12,Akkarena,Weekday,10041,376,10417
+2024,12,Akkarena,Weekend,6279,344,6623
+2024,12,Benteng Somba Opu,Weekday,4949,902,5851
+2024,12,Benteng Somba Opu,Weekend,2653,572,3225
+2024,12,Bugis Waterpark,Weekday,7500,513,8013
+2024,12,Bugis Waterpark,Weekend,5478,366,5844
+2024,12,CPI (Center Point of Indonesia),Weekday,8722,840,9562
+2024,12,CPI (Center Point of Indonesia),Weekend,5990,570,6560
+2024,12,Fort Rotterdam,Weekday,6924,1134,8058
+2024,12,Fort Rotterdam,Weekend,5889,1079,6968
+2024,12,Masjid 99 Kubah,Weekday,7282,496,7778
+2024,12,Masjid 99 Kubah,Weekend,6273,958,7231
+2024,12,Pantai Losari,Weekday,10988,1428,12416
+2024,12,Pantai Losari,Weekend,6003,773,6776
+2024,12,Paotere,Weekday,3788,463,4251
+2024,12,Paotere,Weekend,2654,479,3133
+2024,12,Pulau Samalona,Weekday,5524,1374,6898
+2024,12,Pulau Samalona,Weekend,5565,575,6140
+2025,1,Akkarena,Weekday,5487,414,5901
+2025,1,Akkarena,Weekend,5152,559,5711
+2025,1,Benteng Somba Opu,Weekday,4430,791,5221
+2025,1,Benteng Somba Opu,Weekend,3371,688,4059
+2025,1,Bugis Waterpark,Weekday,10793,601,11394
+2025,1,Bugis Waterpark,Weekend,7772,364,8136
+2025,1,CPI (Center Point of Indonesia),Weekday,11231,1536,12767
+2025,1,CPI (Center Point of Indonesia),Weekend,7555,604,8159
+2025,1,Fort Rotterdam,Weekday,9694,2334,12028
+2025,1,Fort Rotterdam,Weekend,5656,758,6414
+2025,1,Masjid 99 Kubah,Weekday,6687,939,7626
+2025,1,Masjid 99 Kubah,Weekend,5878,465,6343
+2025,1,Pantai Losari,Weekday,10407,1362,11769
+2025,1,Pantai Losari,Weekend,8582,1161,9743
+2025,1,Paotere,Weekday,5455,335,5790
+2025,1,Paotere,Weekend,2238,358,2596
+2025,1,Pulau Samalona,Weekday,6999,1335,8334
+2025,1,Pulau Samalona,Weekend,4988,790,5778
+2025,2,Akkarena,Weekday,5704,583,6287
+2025,2,Akkarena,Weekend,3245,258,3503
+2025,2,Benteng Somba Opu,Weekday,3459,728,4187
+2025,2,Benteng Somba Opu,Weekend,2212,367,2579
+2025,2,Bugis Waterpark,Weekday,7787,291,8078
+2025,2,Bugis Waterpark,Weekend,3608,317,3925
+2025,2,CPI (Center Point of Indonesia),Weekday,8004,456,8460
+2025,2,CPI (Center Point of Indonesia),Weekend,4630,356,4986
+2025,2,Fort Rotterdam,Weekday,5929,984,6913
+2025,2,Fort Rotterdam,Weekend,2846,813,3659
+2025,2,Masjid 99 Kubah,Weekday,3277,204,3481
+2025,2,Masjid 99 Kubah,Weekend,3435,349,3784
+2025,2,Pantai Losari,Weekday,8490,907,9397
+2025,2,Pantai Losari,Weekend,5443,973,6416
+2025,2,Paotere,Weekday,2710,281,2991
+2025,2,Paotere,Weekend,1506,192,1698
+2025,2,Pulau Samalona,Weekday,5170,363,5533
+2025,2,Pulau Samalona,Weekend,2537,509,3046
+2025,3,Akkarena,Weekday,6917,240,7157
+2025,3,Akkarena,Weekend,2403,192,2595
+2025,3,Benteng Somba Opu,Weekday,3264,530,3794
+2025,3,Benteng Somba Opu,Weekend,2146,374,2520
+2025,3,Bugis Waterpark,Weekday,5824,425,6249
+2025,3,Bugis Waterpark,Weekend,3510,313,3823
+2025,3,CPI (Center Point of Indonesia),Weekday,7041,749,7790
+2025,3,CPI (Center Point of Indonesia),Weekend,5024,512,5536
+2025,3,Fort Rotterdam,Weekday,4248,1225,5473
+2025,3,Fort Rotterdam,Weekend,4417,645,5062
+2025,3,Masjid 99 Kubah,Weekday,4575,342,4917
+2025,3,Masjid 99 Kubah,Weekend,3238,327,3565
+2025,3,Pantai Losari,Weekday,6292,1246,7538
+2025,3,Pantai Losari,Weekend,5676,585,6261
+2025,3,Paotere,Weekday,1811,381,2192
+2025,3,Paotere,Weekend,1627,243,1870
+2025,3,Pulau Samalona,Weekday,4709,934,5643
+2025,3,Pulau Samalona,Weekend,2969,554,3523
+2025,4,Akkarena,Weekday,6170,421,6591
+2025,4,Akkarena,Weekend,2944,252,3196
+2025,4,Benteng Somba Opu,Weekday,3475,340,3815
+2025,4,Benteng Somba Opu,Weekend,3096,451,3547
+2025,4,Bugis Waterpark,Weekday,8011,400,8411
+2025,4,Bugis Waterpark,Weekend,4336,173,4509
+2025,4,CPI (Center Point of Indonesia),Weekday,6611,553,7164
+2025,4,CPI (Center Point of Indonesia),Weekend,3807,436,4243
+2025,4,Fort Rotterdam,Weekday,5482,280,5762
+2025,4,Fort Rotterdam,Weekend,2819,861,3680
+2025,4,Masjid 99 Kubah,Weekday,5548,708,6256
+2025,4,Masjid 99 Kubah,Weekend,3929,516,4445
+2025,4,Pantai Losari,Weekday,9749,873,10622
+2025,4,Pantai Losari,Weekend,5203,322,5525
+2025,4,Paotere,Weekday,2437,283,2720
+2025,4,Paotere,Weekend,1818,74,1892
+2025,4,Pulau Samalona,Weekday,5989,840,6829
+2025,4,Pulau Samalona,Weekend,2671,565,3236
+2025,5,Akkarena,Weekday,4393,302,4695
+2025,5,Akkarena,Weekend,3236,273,3509
+2025,5,Benteng Somba Opu,Weekday,3639,409,4048
+2025,5,Benteng Somba Opu,Weekend,2244,556,2800
+2025,5,Bugis Waterpark,Weekday,4476,166,4642
+2025,5,Bugis Waterpark,Weekend,4241,267,4508
+2025,5,CPI (Center Point of Indonesia),Weekday,7397,457,7854
+2025,5,CPI (Center Point of Indonesia),Weekend,4278,225,4503
+2025,5,Fort Rotterdam,Weekday,8081,770,8851
+2025,5,Fort Rotterdam,Weekend,5266,704,5970
+2025,5,Masjid 99 Kubah,Weekday,6166,517,6683
+2025,5,Masjid 99 Kubah,Weekend,3838,406,4244
+2025,5,Pantai Losari,Weekday,9566,863,10429
+2025,5,Pantai Losari,Weekend,6838,745,7583
+2025,5,Paotere,Weekday,3251,301,3552
+2025,5,Paotere,Weekend,1666,188,1854
+2025,5,Pulau Samalona,Weekday,4506,797,5303
+2025,5,Pulau Samalona,Weekend,2580,673,3253
+2025,6,Akkarena,Weekday,8943,614,9557
+2025,6,Akkarena,Weekend,4958,311,5269
+2025,6,Benteng Somba Opu,Weekday,5281,1076,6357
+2025,6,Benteng Somba Opu,Weekend,4028,484,4512
+2025,6,Bugis Waterpark,Weekday,9701,294,9995
+2025,6,Bugis Waterpark,Weekend,7843,279,8122
+2025,6,CPI (Center Point of Indonesia),Weekday,9846,705,10551
+2025,6,CPI (Center Point of Indonesia),Weekend,5385,980,6365
+2025,6,Fort Rotterdam,Weekday,11917,2212,14129
+2025,6,Fort Rotterdam,Weekend,5510,1198,6708
+2025,6,Masjid 99 Kubah,Weekday,5118,842,5960
+2025,6,Masjid 99 Kubah,Weekend,6613,830,7443
+2025,6,Pantai Losari,Weekday,12299,2095,14394
+2025,6,Pantai Losari,Weekend,9857,597,10454
+2025,6,Paotere,Weekday,4493,62,4555
+2025,6,Paotere,Weekend,3276,140,3416
+2025,6,Pulau Samalona,Weekday,6094,1188,7282
+2025,6,Pulau Samalona,Weekend,4559,842,5401
+2025,7,Akkarena,Weekday,8249,573,8822
+2025,7,Akkarena,Weekend,5870,412,6282
+2025,7,Benteng Somba Opu,Weekday,6500,864,7364
+2025,7,Benteng Somba Opu,Weekend,4453,568,5021
+2025,7,Bugis Waterpark,Weekday,8939,804,9743
+2025,7,Bugis Waterpark,Weekend,6724,372,7096
+2025,7,CPI (Center Point of Indonesia),Weekday,13613,149,13762
+2025,7,CPI (Center Point of Indonesia),Weekend,11012,744,11756
+2025,7,Fort Rotterdam,Weekday,10586,1888,12474
+2025,7,Fort Rotterdam,Weekend,8119,1226,9345
+2025,7,Masjid 99 Kubah,Weekday,9326,1186,10512
+2025,7,Masjid 99 Kubah,Weekend,5601,784,6385
+2025,7,Pantai Losari,Weekday,12668,1585,14253
+2025,7,Pantai Losari,Weekend,8721,1967,10688
+2025,7,Paotere,Weekday,4226,183,4409
+2025,7,Paotere,Weekend,3370,346,3716
+2025,7,Pulau Samalona,Weekday,8780,791,9571
+2025,7,Pulau Samalona,Weekend,5522,538,6060
+2025,8,Akkarena,Weekday,7446,258,7704
+2025,8,Akkarena,Weekend,4074,208,4282
+2025,8,Benteng Somba Opu,Weekday,3614,603,4217
+2025,8,Benteng Somba Opu,Weekend,2667,423,3090
+2025,8,Bugis Waterpark,Weekday,6361,331,6692
+2025,8,Bugis Waterpark,Weekend,3521,128,3649
+2025,8,CPI (Center Point of Indonesia),Weekday,9063,462,9525
+2025,8,CPI (Center Point of Indonesia),Weekend,5610,607,6217
+2025,8,Fort Rotterdam,Weekday,7748,1463,9211
+2025,8,Fort Rotterdam,Weekend,4898,485,5383
+2025,8,Masjid 99 Kubah,Weekday,6759,497,7256
+2025,8,Masjid 99 Kubah,Weekend,2812,161,2973
+2025,8,Pantai Losari,Weekday,13008,1122,14130
+2025,8,Pantai Losari,Weekend,6255,1028,7283
+2025,8,Paotere,Weekday,3551,335,3886
+2025,8,Paotere,Weekend,1748,261,2009
+2025,8,Pulau Samalona,Weekday,4361,1048,5409
+2025,8,Pulau Samalona,Weekend,3079,527,3606
+2025,9,Akkarena,Weekday,2526,597,3123
+2025,9,Akkarena,Weekend,2497,123,2620
+2025,9,Benteng Somba Opu,Weekday,3968,856,4824
+2025,9,Benteng Somba Opu,Weekend,2879,395,3274
+2025,9,Bugis Waterpark,Weekday,6143,420,6563
+2025,9,Bugis Waterpark,Weekend,4805,107,4912
+2025,9,CPI (Center Point of Indonesia),Weekday,6726,647,7373
+2025,9,CPI (Center Point of Indonesia),Weekend,3830,413,4243
+2025,9,Fort Rotterdam,Weekday,4924,1627,6551
+2025,9,Fort Rotterdam,Weekend,4676,600,5276
+2025,9,Masjid 99 Kubah,Weekday,3699,769,4468
+2025,9,Masjid 99 Kubah,Weekend,2537,383,2920
+2025,9,Pantai Losari,Weekday,6896,620,7516
+2025,9,Pantai Losari,Weekend,7189,917,8106
+2025,9,Paotere,Weekday,2703,334,3037
+2025,9,Paotere,Weekend,1905,197,2102
+2025,9,Pulau Samalona,Weekday,2760,648,3408
+2025,9,Pulau Samalona,Weekend,2292,306,2598
+2025,10,Akkarena,Weekday,5032,412,5444
+2025,10,Akkarena,Weekend,3613,341,3954
+2025,10,Benteng Somba Opu,Weekday,3377,431,3808
+2025,10,Benteng Somba Opu,Weekend,2310,393,2703
+2025,10,Bugis Waterpark,Weekday,5131,321,5452
+2025,10,Bugis Waterpark,Weekend,3381,334,3715
+2025,10,CPI (Center Point of Indonesia),Weekday,4741,1005,5746
+2025,10,CPI (Center Point of Indonesia),Weekend,3388,357,3745
+2025,10,Fort Rotterdam,Weekday,5024,1064,6088
+2025,10,Fort Rotterdam,Weekend,2663,752,3415
+2025,10,Masjid 99 Kubah,Weekday,3517,655,4172
+2025,10,Masjid 99 Kubah,Weekend,3557,461,4018
+2025,10,Pantai Losari,Weekday,8777,729,9506
+2025,10,Pantai Losari,Weekend,5526,422,5948
+2025,10,Paotere,Weekday,2440,269,2709
+2025,10,Paotere,Weekend,1422,146,1568
+2025,10,Pulau Samalona,Weekday,3573,847,4420
+2025,10,Pulau Samalona,Weekend,2688,628,3316
+2025,11,Akkarena,Weekday,4962,627,5589
+2025,11,Akkarena,Weekend,2902,361,3263
+2025,11,Benteng Somba Opu,Weekday,4400,412,4812
+2025,11,Benteng Somba Opu,Weekend,2512,504,3016
+2025,11,Bugis Waterpark,Weekday,3565,330,3895
+2025,11,Bugis Waterpark,Weekend,5056,129,5185
+2025,11,CPI (Center Point of Indonesia),Weekday,5733,417,6150
+2025,11,CPI (Center Point of Indonesia),Weekend,4541,347,4888
+2025,11,Fort Rotterdam,Weekday,6811,1615,8426
+2025,11,Fort Rotterdam,Weekend,3473,391,3864
+2025,11,Masjid 99 Kubah,Weekday,6155,675,6830
+2025,11,Masjid 99 Kubah,Weekend,2712,404,3116
+2025,11,Pantai Losari,Weekday,7614,988,8602
+2025,11,Pantai Losari,Weekend,5460,673,6133
+2025,11,Paotere,Weekday,2233,250,2483
+2025,11,Paotere,Weekend,1461,127,1588
+2025,11,Pulau Samalona,Weekday,4368,356,4724
+2025,11,Pulau Samalona,Weekend,3045,571,3616
+2025,12,Akkarena,Weekday,7899,889,8788
+2025,12,Akkarena,Weekend,7723,525,8248
+2025,12,Benteng Somba Opu,Weekday,4720,820,5540
+2025,12,Benteng Somba Opu,Weekend,5137,647,5784
+2025,12,Bugis Waterpark,Weekday,8473,193,8666
+2025,12,Bugis Waterpark,Weekend,8020,650,8670
+2025,12,CPI (Center Point of Indonesia),Weekday,12402,1153,13555
+2025,12,CPI (Center Point of Indonesia),Weekend,9439,1064,10503
+2025,12,Fort Rotterdam,Weekday,10824,1025,11849
+2025,12,Fort Rotterdam,Weekend,7007,888,7895
+2025,12,Masjid 99 Kubah,Weekday,8446,1376,9822
+2025,12,Masjid 99 Kubah,Weekend,5883,730,6613
+2025,12,Pantai Losari,Weekday,16114,1927,18041
+2025,12,Pantai Losari,Weekend,10991,934,11925
+2025,12,Paotere,Weekday,6484,545,7029
+2025,12,Paotere,Weekend,3148,303,3451
+2025,12,Pulau Samalona,Weekday,6448,735,7183
+2025,12,Pulau Samalona,Weekend,3314,966,4280
